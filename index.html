@@ -73,8 +73,8 @@
 <div id="video" class="panel"><button class="x" aria-label="Cerrar">&#xD7;</button><div class="frame" id="video-slot"></div></div>
 
 <div id="door" class="panel"><button class="x" aria-label="Cerrar">&#xD7;</button>
-  <div class="tag">LA PUERTA ROJA</div><h2>M&#xDA;SICA QUE NADIE HA ESCUCHADO</h2>
-  <p>Deja tu correo y escucha un adelanto de una canci&#xF3;n que todav&#xED;a no sale.</p>
+  <div class="tag">LA PUERTA ROJA</div><h2>&#xBF;QU&#xC9; HAY DETR&#xC1;S?</h2>
+  <p>Deja tu correo, escucha un pedacito de una canci&#xF3;n y ent&#xE9;rate primero de mi m&#xFA;sica nueva.</p>
   <form id="door-f"><input type="text" name="fields[first_name]" placeholder="Tu nombre" autocomplete="given-name" aria-label="Tu nombre"><input type="email" name="email_address" placeholder="Tu correo" autocomplete="email" required aria-label="Tu correo"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label class="ok"><input type="checkbox" required><span>Quiero recibir correos de Luis Sandoval sobre m&#xFA;sica nueva y eventos. Tengo 13 a&#xF1;os o m&#xE1;s y me puedo dar de baja cuando quiera.</span></label>
   <button class="go">ABRIR LA PUERTA</button><div class="out" role="status"></div></form></div>
@@ -93,7 +93,7 @@ const MUSIC = {
 const SHOT=new URLSearchParams(location.search).has("shot"); if(SHOT) document.getElementById("hint").remove();
 // RED DOOR. kitForm: the number of the Kit form that collects emails (empty = preview only, nothing is saved).
 // song: a SHORT clip to play after sign-up, e.g. 'adelanto.mp3'. Never put the full unreleased song here: this site's files are public.
-const DOOR = { kitForm: '', song: '' };
+const DOOR = { kitForm: '10432317', song: 'el-chinito-adelanto.mp3' };
 const fmt = n => Math.round(n).toLocaleString('en-US');
 
 // ---------- loader ----------
